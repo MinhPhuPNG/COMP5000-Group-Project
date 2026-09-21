@@ -1,5 +1,4 @@
-# COMP5000-Group-Project
-# Commission Hub
+# COMP5000-Group-Project - Commission Hub
 
 ## Project Overview
 The application will be about
