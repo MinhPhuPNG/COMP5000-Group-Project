@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hub>
+    <artists>
+        <artist id="A1">
+            <username>tinydesk</username>
+            <password>pass1</password>
+            <name>Cour Ney</name>
+            <bio>Digital illustrator specializing in character art.</bio>
+            <guidelines>Currently Busy</guidelines>
+            <price>50.00</price>
+            <reviews>
+                <review rating="5">Wonderful! Worth the price.</review>
+                <review rating="4">Price isn't accurate, it's different per request.</review>
+            </reviews>
+        </artist>
+        <artist id="A2">
+            <username>brocolli</username>
+            <password>pass2</password>
+            <name>River Win</name>
+            <bio>Character Headshots</bio>
+            <guidelines>Send a clear request or reference.</guidelines>
+            <price>5.00</price>
+            <reviews/>
+        </artist>
+    </artists>
+    <commissions/>
+</hub>

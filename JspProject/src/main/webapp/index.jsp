@@ -1,7 +1,6 @@
-<%@ page contentType="text/html; charset=UTF-8" pageEncoding="UTF-8" %>
-<!DOCTYPE html>
-<html>
-<body>
-  <p>Server time: <%= new java.util.Date() %></p>
-</body>
-</html>
+<%@ page contentType="text/html;charset=UTF-8" %>
+<% if (request.getAttribute("thumbs") == null) { response.sendRedirect("hub?action=home"); return; } %>
+<%@ include file="includes/header.jsp" %>
+<h2>Featured Artists</h2>
+<%= request.getAttribute("thumbs") %>
+<jsp:include page="includes/footer.jsp" />
