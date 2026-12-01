@@ -1,0 +1,8 @@
+<req:requests xmlns:req="http://commissionhub.example/requests">
+    <req:request artist="a1" customer="c1" id="r1" status="finished">
+        <req:description>Headshot of OC: @ada</req:description>
+    </req:request>
+    <req:request artist="a1" customer="c2" id="r2" status="finished">
+        <req:description>Banner for channel. @example_channel</req:description>
+    </req:request>
+</req:requests>

@@ -1,0 +1,38 @@
+<!ELEMENT hub (art:artists, cus:customers, req:requests, rev:reviews)>
+
+        <!ELEMENT art:artists (art:artist+)>
+        <!ATTLIST art:artists xmlns:art CDATA #FIXED "http://commissionhub.example/artists">
+        <!ELEMENT art:artist (art:username, art:password, art:name, art:bio, art:guidelines,
+                art:minPrice, art:maxPrice, art:works)>
+        <!ATTLIST art:artist id ID #REQUIRED>
+        <!ELEMENT art:username (#PCDATA)>
+        <!ELEMENT art:password (#PCDATA)>
+        <!ELEMENT art:name (#PCDATA)>
+        <!ELEMENT art:bio (#PCDATA)>
+        <!ELEMENT art:guidelines (#PCDATA)>
+        <!ELEMENT art:minPrice (#PCDATA)>
+        <!ELEMENT art:maxPrice (#PCDATA)>
+        <!ELEMENT art:works (art:file*)>
+        <!ELEMENT art:file (#PCDATA)>
+
+        <!ELEMENT cus:customers (cus:customer+)>
+        <!ATTLIST cus:customers xmlns:cus CDATA #FIXED "http://commissionhub.example/customers">
+        <!ELEMENT cus:customer (cus:username, cus:password)>
+        <!ATTLIST cus:customer id ID #REQUIRED>
+        <!ELEMENT cus:username (#PCDATA)>
+        <!ELEMENT cus:password (#PCDATA)>
+
+        <!ELEMENT req:requests (req:request*)>
+        <!ATTLIST req:requests xmlns:req CDATA #FIXED "http://commissionhub.example/requests">
+        <!ELEMENT req:request (req:description)>
+        <!ATTLIST req:request id       ID    #REQUIRED
+                artist   IDREF #REQUIRED
+                customer IDREF #REQUIRED
+                status   (waiting|accepted|in-progress|finished) #REQUIRED>
+        <!ELEMENT req:description (#PCDATA)>
+
+        <!ELEMENT rev:reviews (rev:review*)>
+        <!ATTLIST rev:reviews xmlns:rev CDATA #FIXED "http://commissionhub.example/reviews">
+        <!ELEMENT rev:review (#PCDATA)>
+        <!ATTLIST rev:review artist IDREF #REQUIRED
+                rating (1|2|3|4|5) #REQUIRED>

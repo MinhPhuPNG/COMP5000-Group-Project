@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 10px;
+}
+.header, .footer {
+    background: #ddd;
+    padding: 10px;
+    margin: 10px 0;
+}
+.header a { margin-right: 8px; }
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+.thumb {
+    width: 170px;
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: center;
+    text-decoration: none;
+    color: black;
+}
+.thumb img { width: 100%; height: 110px; object-fit: cover; }
+.works img { height: 120px; margin-right: 6px; }
+.warn { color: red; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #999; padding: 5px; text-align: left; }
+textarea, input[type=text], input[type=password] { width: 100%; max-width: 450px; }
+
+@media (max-width: 600px) {
+    .thumb { width: 100%; }
+}

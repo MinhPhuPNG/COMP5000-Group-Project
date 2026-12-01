@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rev:reviews xmlns:rev="http://commissionhub.example/reviews">
+    <rev:review artist="a1" rating="5">Fantastic work, very fast!</rev:review>
+    <rev:review artist="a1" rating="4">Great communication.</rev:review>
+</rev:reviews>
