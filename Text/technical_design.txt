@@ -7,20 +7,21 @@ Data will be received through form submission by user input on the JSP pages and
 XML data will dynamically be rendered on web page templates for users (home page) using XSLT.
 
 Components to be used in the program
-Pages (JSP)
-Homepage
-Displays multiple thumbnails on a front page.
-Individual Artist Page
-The Artists customized posted portfolio, personal guidelines, prices, and previous customer reviews/ratings will be displayed here.
-For the scope of this class, due to file uploads not being covered, we may or may not do example artist pictures/works for the prototype.
-Request Hub
-Form for users to submit commission requests.
-Look at or cancel outgoing requests to or from other users.
-Dashboard
-Artists’ homepage to edit their portfolio.
-Login
-Simple user login,
-Data stored as XML files for information needed to fill in pages above. XSD schema will be used by JSP for the validation of forms when editing/posting to the server.
+  Pages (JSP)
+    Homepage
+      Displays multiple thumbnails on a front page.
+    Individual Artist Page
+      The Artists customized posted portfolio, personal guidelines, prices, and previous customer reviews/ratings will be displayed here.
+      For the scope of this class, due to file uploads not being covered, we may or may not do example artist pictures/works for the prototype.
+    Request Hub
+      Form for users to submit commission requests.
+      Look at or cancel outgoing requests to or from other users.
+    Dashboard
+      Artists’ homepage to edit their portfolio.
+    Login
+      Simple user login,
+  Data stored as XML files for information needed to fill in pages above. XSD schema will be used by JSP for the validation of forms when editing/posting to the server.
+
 Component Interactions
 Browser will request a JSP Page
 XML files populate information for each page
