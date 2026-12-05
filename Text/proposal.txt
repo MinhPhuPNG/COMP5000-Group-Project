@@ -1,0 +1,29 @@
+Commission Hub
+COMP 5000, Fall 2026
+Phuong Nguyen and Courtney Lin
+1.1 About this Application
+Commission Hub will be a streamlined online platform that simplifies the process of art commissions. Similar to an e-commerce posting platform, artists will be able to showcase their portfolio through postings. This allows prospective clients to browse, compare, and search for custom commissions that suit their tastes and allows artists to set personal guidelines and prices.
+
+1.2 Conceptual Design
+Commission Hub will require Form Input, Data Display/Rendering, and Data Structure/Storage for said displays to render.
+Users will interact with front-end forms processed and stored as XML files for login, commission requests, and portfolio submissions.
+JSP acts to support user form submissions to validate inputs and update persistent XML files against XML schema files (.xsd).
+The front page and individual artist portfolio pages will be dynamically rendered by using XSLT templates filled with the XML data objects.
+2.1 Functionalities to Users (Customers)
+Allows prospective customers to view artist portfolio and works, including reviews from previous customers before purchasing a commission.
+Search for Art
+Browse Art Services
+Inspect specific Artists
+Artist’s portfolio of works
+Reviews
+Prices
+Request Art
+Fill out artist request form
+2.2 Functionalities to Sellers (Artists)
+Allows artists to showcase their works to find  prospective customers.
+Post information one time portfolio style
+Guidelines
+Prices
+Artworks
+Receive Commissions
+Establishes point of contact
