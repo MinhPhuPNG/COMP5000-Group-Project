@@ -15,7 +15,7 @@
         </art:works>
     </art:artist>
     <art:artist id="a2">
-        <art:username>brocoli</art:username>
+        <art:username>brocolli</art:username>
         <art:password>pass2</art:password>
         <art:name>River Win</art:name>
         <art:bio>OC Headshots</art:bio>

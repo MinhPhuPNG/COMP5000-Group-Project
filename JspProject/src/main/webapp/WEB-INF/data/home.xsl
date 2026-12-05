@@ -8,9 +8,8 @@
         <div class="grid">
             <xsl:for-each select="art:artist">
                 <a class="thumb" href="artist?id={@id}">
-                    <img src="images/{art:works/art:file[1]}" alt="artwork"/>
-                    <h3><xsl:value-of select="art:name"/></h3>
-                    <p>From $<xsl:value-of select="format-number(art:minPrice, '0.00')"/></p>
+                    <img src="images/{art:works/art:file[1]}" alt="{art:name}"/>
+                    <p><xsl:value-of select="art:name"/></p>
                 </a>
             </xsl:for-each>
         </div>

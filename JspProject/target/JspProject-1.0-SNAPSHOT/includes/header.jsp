@@ -14,12 +14,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <base href="<%= request.getContextPath() %>/">
     <title>Commission Hub</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <div class="header">
-    <b>Commission Hub</b> |
+    <b>Commission Hub</b>
     <a href="home">Home</a>
     <a href="overview">Artist Overview</a>
     <% if (hRole == null) { %>
