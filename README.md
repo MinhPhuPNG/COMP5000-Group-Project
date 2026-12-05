@@ -22,7 +22,9 @@ LOGIN
 Login keeps the user in the session. "Remember me" saves the username in a cookie for 30 days. Artist pages are opened with the URL artist?id=a1.
 
 REQUEST STATUS
+
 waiting -> accepted -> in progress -> finished
+
 Either side can cancel a request that is not finished.
 
 LOGINS
