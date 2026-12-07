@@ -30,3 +30,12 @@ Either side can cancel a request that is not finished.
 LOGINS
 Artists: tinydesk / pass1, brocolli / pass2
 Customers: sam / pw1, kim / pw2
+
+## Changes from our first Technical Design based on feedback
+- XSD schema replaced by a DTD with ID/IDREF and our own namespaces.
+- Servlets added between the forms and the XML (MVC).
+- Request statuses added: waiting, accepted, in progress, finished.
+- Artist Overview page added with XSLT.
+- Session, remember me cookie and artist?id= URLs added.
+- Commission requests are now sent from each artist's own page. The Request Hub is for tracking requests.
+- Artists can accept, start and finish requests, in addition to customers cancelling them.
