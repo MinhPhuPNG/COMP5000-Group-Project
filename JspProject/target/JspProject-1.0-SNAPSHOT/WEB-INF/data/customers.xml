@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<cus:customers xmlns:cus="http://commissionhub.example/customers">
-    <cus:customer id="c1"><cus:username>sam</cus:username><cus:password>pw1</cus:password></cus:customer>
-    <cus:customer id="c2"><cus:username>kim</cus:username><cus:password>pw2</cus:password></cus:customer>
-</cus:customers>
