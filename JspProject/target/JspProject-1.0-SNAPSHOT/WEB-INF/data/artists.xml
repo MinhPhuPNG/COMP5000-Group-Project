@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="overview.xsl"?>
+<art:artists xmlns:art="http://commissionhub.example/artists">
+    <art:artist id="a1">
+        <art:username>tinydesk</art:username>
+        <art:password>pass1</art:password>
+        <art:name>Cour Ney</art:name>
+        <art:bio>Digital illustrator specializing in character art.</art:bio>
+        <art:guidelines>Prices vary, currently busy.</art:guidelines>
+        <art:minPrice>25.00</art:minPrice>
+        <art:maxPrice>150.00</art:maxPrice>
+        <art:works>
+            <art:file>example1.png</art:file>
+            <art:file>example2.jpeg</art:file>
+        </art:works>
+    </art:artist>
+    <art:artist id="a2">
+        <art:username>brocolli</art:username>
+        <art:password>pass2</art:password>
+        <art:name>River Win</art:name>
+        <art:bio>OC Headshots</art:bio>
+        <art:guidelines>Send a clear reference photo.</art:guidelines>
+        <art:minPrice>5</art:minPrice>
+        <art:maxPrice>10.00</art:maxPrice>
+        <art:works>
+            <art:file>example3.png</art:file>
+        </art:works>
+    </art:artist>
+</art:artists>

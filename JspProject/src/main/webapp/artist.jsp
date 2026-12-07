@@ -13,7 +13,7 @@
 
 <div class="works">
     <% for (String file : artist.getWorks()) { %>
-    <img src="images/<%= file %>" alt="artwork">
+    <img src="artwork/<%= file %>" alt="artwork">
     <% } %>
 </div>
 

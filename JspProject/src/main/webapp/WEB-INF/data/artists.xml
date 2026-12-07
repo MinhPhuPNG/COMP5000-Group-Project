@@ -10,8 +10,8 @@
         <art:minPrice>25.00</art:minPrice>
         <art:maxPrice>150.00</art:maxPrice>
         <art:works>
-            <art:file>ex1.jpg</art:file>
-            <art:file>ex2.jpg</art:file>
+            <art:file>example1.png</art:file>
+            <art:file>example2.jpeg</art:file>
         </art:works>
     </art:artist>
     <art:artist id="a2">
@@ -23,7 +23,7 @@
         <art:minPrice>5</art:minPrice>
         <art:maxPrice>10.00</art:maxPrice>
         <art:works>
-            <art:file>ex1.jpg</art:file>
+            <art:file>example3.png</art:file>
         </art:works>
     </art:artist>
 </art:artists>
