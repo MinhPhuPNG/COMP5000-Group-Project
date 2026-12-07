@@ -1,6 +1,6 @@
 # COMP5000-Group-Project - Commission Hub
-# Phuong Nguyen and Courtney Lin
 ## Project Overview
+Phuong Nguyen and Courtney Lin
 The application will be about
 * For Clients: Allows prospective customers to view artist portfolio and works, including reviews from previous customers before requesting a commission.
 * For Artists: Allows artists to showcase their works and get in touch with prospective customers, with guidelines displayed on their portfolio.
